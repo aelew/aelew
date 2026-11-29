@@ -25,15 +25,15 @@ student, tinkerer, software engineer
 <kbd>
   <picture>
     <source
-      srcset="https://grs.aelew.com/api?username=aelew&custom_title=GitHub%20Statistics&hide_rank=true&show_icons=true&line_height=22&text_bold=false&hide=issues&theme=github_dark&border_color=2F353D"
+      srcset="https://gse.ext-apps.aelew.com/api?username=aelew&custom_title=GitHub%20Statistics&hide_rank=true&show_icons=true&line_height=22&text_bold=false&hide=issues&theme=github_dark&border_color=2F353D"
       media="(prefers-color-scheme: dark)"
     />
     <source
-      srcset="https://grs.aelew.com/api?username=aelew&custom_title=GitHub%20Statistics&hide_rank=true&show_icons=true&line_height=22&text_bold=false&hide=issues"
+      srcset="https://gse.ext-apps.aelew.com/api?username=aelew&custom_title=GitHub%20Statistics&hide_rank=true&show_icons=true&line_height=22&text_bold=false&hide=issues"
       media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
     />
     <img
-      src="https://grs.aelew.com/api?username=aelew&custom_title=GitHub%20Statistics&hide_rank=true&show_icons=true&line_height=22&text_bold=false&hide=issues"
+      src="https://gse.ext-apps.aelew.com/api?username=aelew&custom_title=GitHub%20Statistics&hide_rank=true&show_icons=true&line_height=22&text_bold=false&hide=issues"
       height="160"
     />
   </picture>
@@ -42,15 +42,15 @@ student, tinkerer, software engineer
 <kbd>
   <picture>
     <source
-      srcset="https://grs.aelew.com/api/top-langs/?username=aelew&layout=compact&langs_count=6&size_weight=0.25&theme=github_dark&border_color=2F353D"
+      srcset="https://gse.ext-apps.aelew.com/api/top-langs/?username=aelew&layout=compact&langs_count=6&size_weight=0.25&hide=html%2Ccss%2Castro&theme=github_dark&border_color=2F353D"
       media="(prefers-color-scheme: dark)"
     />
     <source
-      srcset="https://grs.aelew.com/api/top-langs/?username=aelew&layout=compact&langs_count=6&size_weight=0.25"
+      srcset="https://gse.ext-apps.aelew.com/api/top-langs/?username=aelew&layout=compact&langs_count=6&size_weight=0.25&hide=html%2Ccss%2Castro"
       media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
     />
     <img
-      src="https://grs.aelew.com/api/top-langs/?username=aelew&layout=compact&langs_count=6&size_weight=0.25"
+      src="https://gse.ext-apps.aelew.com/api/top-langs/?username=aelew&layout=compact&langs_count=6&size_weight=0.25&hide=html%2Ccss%2Castro"
       height="160"
     />
   </picture>
