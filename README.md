@@ -42,15 +42,15 @@ student, tinkerer, software engineer
 <kbd>
   <picture>
     <source
-      srcset="https://gse.ext-apps.aelew.com/api/top-langs/?username=aelew&layout=compact&langs_count=6&size_weight=0.25&hide=html%2Ccss%2Castro&theme=github_dark&border_color=2F353D"
+      srcset="https://gse.ext-apps.aelew.com/api/top-langs/?username=aelew&layout=compact&langs_count=6&size_weight=0.25&hide=html%2Ccss%2Castro%2Cglsl&theme=github_dark&border_color=2F353D"
       media="(prefers-color-scheme: dark)"
     />
     <source
-      srcset="https://gse.ext-apps.aelew.com/api/top-langs/?username=aelew&layout=compact&langs_count=6&size_weight=0.25&hide=html%2Ccss%2Castro"
+      srcset="https://gse.ext-apps.aelew.com/api/top-langs/?username=aelew&layout=compact&langs_count=6&size_weight=0.25&hide=html%2Ccss%2Castro%2Cglsl"
       media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
     />
     <img
-      src="https://gse.ext-apps.aelew.com/api/top-langs/?username=aelew&layout=compact&langs_count=6&size_weight=0.25&hide=html%2Ccss%2Castro"
+      src="https://gse.ext-apps.aelew.com/api/top-langs/?username=aelew&layout=compact&langs_count=6&size_weight=0.25&hide=html%2Ccss%2Castro%2Cglsl"
       height="160"
     />
   </picture>
